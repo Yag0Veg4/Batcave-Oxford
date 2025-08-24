@@ -1,0 +1,318 @@
+/* Green Oxford Dark Theme para Obsidian */
+
+/* ===== VARIABLES DE COLOR ===== */
+.theme-dark {
+  /* Colores principales */
+  --background-primary: #1a1a1a;
+  --background-primary-alt: #2d2d2d;
+  --background-secondary: #232323;
+  --background-secondary-alt: #2a2a2a;
+  --background-modifier-border: #355E3B;
+  --background-modifier-form-field: #2d2d2d;
+  --background-modifier-form-field-highlighted: #355E3B;
+  --background-modifier-box-shadow: rgba(53, 94, 59, 0.3);
+  --background-modifier-success: #4A7C59;
+  --background-modifier-error: #8B4B4B;
+  --background-modifier-error-rgb: 139, 75, 75;
+  --background-modifier-error-hover: #A55656;
+  
+  /* Texto */
+  --text-normal: #e6e6e6;
+  --text-muted: #b8b8b8;
+  --text-faint: #888888;
+  --text-accent: #4A7C59;
+  --text-accent-hover: #5A8C69;
+  --text-on-accent: #ffffff;
+  
+  /* Verde Oxford y variaciones */
+  --color-accent: #355E3B;
+  --color-accent-rgb: 53, 94, 59;
+  --color-accent-hover: #4A7C59;
+  --color-accent-2: #2A4A2F;
+  --color-green-oxford: #355E3B;
+  --color-green-oxford-light: #4A7C59;
+  --color-green-oxford-dark: #1F3A24;
+  
+  /* Bordes y líneas */
+  --background-modifier-border-hover: #4A7C59;
+  --background-modifier-border-focus: #5A8C69;
+  
+  /* Scrollbars */
+  --scrollbar-bg: #2d2d2d;
+  --scrollbar-thumb-bg: #355E3B;
+  --scrollbar-active-thumb-bg: #4A7C59;
+}
+
+/* ===== FUENTE MONOSPACE ===== */
+/* Instala una fuente mono como JetBrains Mono, Fira Code, o Source Code Pro */
+.theme-dark {
+  --font-monospace: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', 'Consolas', monospace;
+  --font-interface: var(--font-monospace);
+  --font-text: var(--font-monospace);
+  --font-editor: var(--font-monospace);
+}
+
+/* ===== EFECTO GRANULADO ===== */
+body {
+  background-image: 
+    radial-gradient(circle at 1px 1px, rgba(255,255,255,0.03) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.workspace-leaf-content {
+  background-image: 
+    radial-gradient(circle at 1px 1px, rgba(53, 94, 59, 0.05) 1px, transparent 0);
+  background-size: 15px 15px;
+}
+
+/* ===== BARRA LATERAL ===== */
+.workspace-drawer.mod-left .workspace-drawer-inner,
+.workspace-drawer.mod-right .workspace-drawer-inner {
+  background-color: var(--background-secondary);
+  border-right: 2px solid var(--color-green-oxford);
+}
+
+.nav-folder-title,
+.nav-file-title {
+  color: var(--text-normal);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.nav-folder-title:hover,
+.nav-file-title:hover {
+  background-color: var(--color-green-oxford-dark);
+  color: var(--color-green-oxford-light);
+}
+
+.nav-file-title.is-active {
+  background-color: var(--color-green-oxford);
+  color: var(--text-on-accent);
+}
+
+/* ===== EDITOR ===== */
+.workspace-leaf-content[data-type="markdown"] .view-content {
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  font-family: var(--font-editor);
+  line-height: 1.6;
+}
+
+/* Encabezados con estilo verde oxford */
+.cm-header-1,
+.markdown-preview-view h1 {
+  color: var(--color-green-oxford-light);
+  border-bottom: 2px solid var(--color-green-oxford);
+  padding-bottom: 0.2em;
+}
+
+.cm-header-2,
+.markdown-preview-view h2 {
+  color: var(--color-green-oxford-light);
+  border-bottom: 1px solid var(--color-green-oxford-dark);
+}
+
+.cm-header-3,
+.cm-header-4,
+.cm-header-5,
+.cm-header-6,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  color: var(--color-green-oxford-light);
+}
+
+/* Enlaces */
+.cm-link,
+.markdown-preview-view a {
+  color: var(--color-green-oxford-light);
+  text-decoration: none;
+}
+
+.cm-link:hover,
+.markdown-preview-view a:hover {
+  color: var(--text-accent-hover);
+  text-decoration: underline;
+}
+
+/* Código */
+.cm-inline-code,
+.markdown-preview-view code {
+  background-color: var(--color-green-oxford-dark);
+  color: var(--color-green-oxford-light);
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: var(--font-monospace);
+}
+
+/* Bloques de código */
+.cm-s-obsidian pre.HyperMD-codeblock,
+.markdown-preview-view pre {
+  background-color: var(--color-green-oxford-dark);
+  border: 1px solid var(--color-green-oxford);
+  border-radius: 5px;
+  color: var(--text-normal);
+}
+
+/* ===== BARRA DE PESTAÑAS ===== */
+.workspace-tab-header-container {
+  background-color: var(--background-secondary);
+  border-bottom: 2px solid var(--color-green-oxford);
+}
+
+.workspace-tab-header {
+  background-color: var(--background-secondary-alt);
+  color: var(--text-muted);
+  border-radius: 8px 8px 0 0;
+  margin-right: 2px;
+}
+
+.workspace-tab-header.is-active {
+  background-color: var(--color-green-oxford);
+  color: var(--text-on-accent);
+}
+
+.workspace-tab-header:hover {
+  background-color: var(--color-green-oxford-dark);
+  color: var(--color-green-oxford-light);
+}
+
+/* ===== BARRA DE ESTADO ===== */
+.status-bar {
+  background-color: var(--background-secondary);
+  border-top: 1px solid var(--color-green-oxford);
+  color: var(--text-muted);
+}
+
+/* ===== SCROLLBARS PERSONALIZADAS ===== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb-bg);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-active-thumb-bg);
+}
+
+/* ===== MODALES Y POPUPS ===== */
+.modal {
+  background-color: var(--background-primary);
+  border: 2px solid var(--color-green-oxford);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(53, 94, 59, 0.3);
+}
+
+.suggestion-container {
+  background-color: var(--background-primary-alt);
+  border: 1px solid var(--color-green-oxford);
+  border-radius: 5px;
+}
+
+.suggestion-item.is-selected {
+  background-color: var(--color-green-oxford);
+  color: var(--text-on-accent);
+}
+
+/* ===== BOTONES ===== */
+button {
+  background-color: var(--color-green-oxford);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--color-green-oxford-light);
+}
+
+/* ===== CAMPOS DE ENTRADA ===== */
+input[type="text"],
+input[type="search"],
+textarea {
+  background-color: var(--background-modifier-form-field);
+  border: 1px solid var(--color-green-oxford-dark);
+  color: var(--text-normal);
+  font-family: var(--font-monospace);
+}
+
+input[type="text"]:focus,
+input[type="search"]:focus,
+textarea:focus {
+  border-color: var(--color-green-oxford);
+  box-shadow: 0 0 0 2px rgba(53, 94, 59, 0.2);
+}
+
+/* ===== TAGS ===== */
+.tag {
+  background-color: var(--color-green-oxford-dark);
+  color: var(--color-green-oxford-light);
+  border: 1px solid var(--color-green-oxford);
+  border-radius: 12px;
+  font-size: 0.85em;
+  padding: 2px 8px;
+}
+
+/* ===== LISTA DE TAREAS ===== */
+.cm-formatting-task,
+.task-list-item-checkbox {
+  color: var(--color-green-oxford-light);
+}
+
+.is-checked {
+  color: var(--text-faint);
+  text-decoration: line-through;
+}
+
+/* ===== GRÁFICO ===== */
+.graph-view.color-fill {
+  color: var(--color-green-oxford-light);
+}
+
+.graph-view.color-line {
+  color: var(--color-green-oxford);
+}
+
+.graph-view.color-text {
+  color: var(--text-normal);
+}
+
+/* ===== EFECTOS ADICIONALES ===== */
+.workspace-leaf-header {
+  background: linear-gradient(135deg, var(--background-secondary) 0%, var(--color-green-oxford-dark) 100%);
+  border-bottom: 1px solid var(--color-green-oxford);
+}
+
+/* Animaciones suaves */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* ===== RESALTADO DE BÚSQUEDA ===== */
+.search-result-file-match-highlight {
+  background-color: var(--color-green-oxford);
+  color: var(--text-on-accent);
+}
+
+/* ===== DIVISORES ===== */
+hr {
+  border-color: var(--color-green-oxford);
+}
+
+/* ===== CITAS ===== */
+blockquote {
+  border-left: 4px solid var(--color-green-oxford);
+  background-color: var(--color-green-oxford-dark);
+  padding: 10px 15px;
+  margin: 10px 0;
+}

@@ -1,0 +1,8 @@
+{
+    "name": "Batcave Oxford",
+    "version": "1.0.0",
+    "minAppVersion": "0.16.0",
+    "author": "Batman",
+    "authorUrl": "https://github.com/Yag0Veg4",
+    "isDesktopOnly": true
+}
